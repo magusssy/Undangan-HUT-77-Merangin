@@ -68,3 +68,18 @@ section.block:first-of-type{padding-top:64px}
 .gallery figcaption{font-size:8px;letter-spacing:1px;color:#9a7d36;margin-top:8px}
 .agenda{background:#f0f8fb}
 @media(max-width:650px){.tiles{grid-template-columns:1fr}.tile{min-height:0}.navlinks a{display:none}.gallery{grid-template-columns:repeat(2,minmax(0,145px));gap:16px 20px}.official-heading{grid-template-columns:48px 1fr 48px;gap:8px}.official-logo{width:44px;height:50px}}
+
+/* Improve UNDANGAN RESMI label scale and balance between emblems */
+.official-heading .eyebrow{
+  font-size:clamp(11px,1.7vw,13px);
+  line-height:1.3;
+  letter-spacing:2.4px;
+  font-weight:700;
+  color:#98751f;
+  white-space:nowrap;
+  text-align:center;
+}
+@media(max-width:480px){
+  .official-heading{grid-template-columns:48px minmax(0,1fr) 48px;gap:10px}
+  .official-heading .eyebrow{font-size:10px;letter-spacing:1.8px}
+}
