@@ -136,3 +136,31 @@ section.block:first-of-type{padding-top:64px}
   .official-heading .eyebrow{font-size:13px !important;letter-spacing:1.1px !important}
   .official-heading .official-logo{width:36px !important;height:44px !important}
 }
+
+
+/* Dress code and guest instructions — source: official invitation PDF page 5 */
+.dresscode{background:#fbfdfe}
+.dress-table{max-width:760px;margin:30px auto 0;border:1px solid var(--line);background:#fff;text-align:left}
+.dress-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px;padding:13px 18px;border-bottom:1px solid var(--line);align-items:start;font-size:12px;line-height:1.6}
+.dress-row:last-child{border-bottom:0}
+.dress-row strong{color:var(--deep);font-weight:700}
+.dress-row span{color:#536d7d}
+.dress-head{background:#103e65;color:#fff;font-size:9px;letter-spacing:1.2px;font-weight:700}
+.dress-head span{color:#fff}
+.attendance-notes{max-width:760px;margin:18px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:12px;text-align:left}
+.note-card{padding:18px;background:#f5f8f9;border-left:3px solid #d6b34d}
+.note-card b{font-size:10px;letter-spacing:1px;color:#98751f}
+.note-card p{margin:8px 0 0;font-size:12px;line-height:1.7;color:#536d7d}
+.contact-card{max-width:760px;margin:24px auto 0;padding:22px;background:#f0f6f9;text-align:left;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.contact-card>.eyebrow{grid-column:1/-1;margin-bottom:2px}
+.contact-card>div:not(.eyebrow){display:flex;flex-direction:column;gap:5px}
+.contact-card strong{font-size:10px;color:var(--deep)}
+.contact-card span,.contact-card a{font-size:11px;line-height:1.5;color:#536d7d;text-decoration:none}
+.contact-card a{font-weight:700;color:#0877bd}
+@media(max-width:600px){
+  .dress-row{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:10px;padding:12px;font-size:11px}
+  .dress-head{font-size:8px;letter-spacing:.7px}
+  .attendance-notes{grid-template-columns:1fr}
+  .contact-card{grid-template-columns:1fr;gap:12px;padding:18px}
+  .contact-card>.eyebrow{grid-column:auto}
+}
