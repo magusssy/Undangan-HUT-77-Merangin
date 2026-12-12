@@ -102,3 +102,37 @@ section.block:first-of-type{padding-top:64px}
   .official-heading{grid-template-columns:40px minmax(0,1fr) 40px;gap:5px}
   .official-heading .eyebrow{font-size:11px !important;letter-spacing:1.4px}
 }
+
+/* Final scale correction: UNDANGAN RESMI must read as a clear section heading */
+.official-heading{
+  grid-template-columns:64px minmax(0,1fr) 64px !important;
+  gap:12px !important;
+  max-width:560px !important;
+  margin:0 auto 18px !important;
+}
+.official-heading .eyebrow{
+  font-size:20px !important;
+  line-height:1.2 !important;
+  letter-spacing:3px !important;
+  font-weight:700 !important;
+  white-space:nowrap !important;
+  text-align:center !important;
+}
+.official-heading .official-logo{width:58px !important;height:64px !important}
+@media(max-width:520px){
+  .official-heading{
+    grid-template-columns:48px minmax(0,1fr) 48px !important;
+    gap:8px !important;
+    max-width:100% !important;
+  }
+  .official-heading .eyebrow{
+    font-size:clamp(14px,4.1vw,18px) !important;
+    letter-spacing:1.8px !important;
+  }
+  .official-heading .official-logo{width:44px !important;height:50px !important}
+}
+@media(max-width:370px){
+  .official-heading{grid-template-columns:38px minmax(0,1fr) 38px !important;gap:5px !important}
+  .official-heading .eyebrow{font-size:13px !important;letter-spacing:1.1px !important}
+  .official-heading .official-logo{width:36px !important;height:44px !important}
+}
