@@ -83,3 +83,22 @@ section.block:first-of-type{padding-top:64px}
   .official-heading{grid-template-columns:48px minmax(0,1fr) 48px;gap:10px}
   .official-heading .eyebrow{font-size:10px;letter-spacing:1.8px}
 }
+
+/* Stronger mobile scale for the official invitation label */
+.official-heading .eyebrow{
+  font-size:15px !important;
+  line-height:1.35;
+  letter-spacing:2.8px;
+  font-weight:700;
+  color:#98751f;
+  white-space:nowrap;
+  text-align:center;
+}
+@media(max-width:520px){
+  .official-heading{grid-template-columns:48px minmax(0,1fr) 48px;gap:7px}
+  .official-heading .eyebrow{font-size:13px !important;letter-spacing:2px}
+}
+@media(max-width:370px){
+  .official-heading{grid-template-columns:40px minmax(0,1fr) 40px;gap:5px}
+  .official-heading .eyebrow{font-size:11px !important;letter-spacing:1.4px}
+}
