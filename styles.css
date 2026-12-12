@@ -24,3 +24,9 @@ h2{font:600 clamp(34px,7vw,52px)/1.13 'Playfair Display';color:var(--deep);margi
 @keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
 @media(max-width:650px){.tiles{grid-template-columns:1fr}.tile{min-height:0}.gallery{grid-template-columns:repeat(2,1fr)}.navlinks a{display:none}.cover{min-height:94svh}.cover:before{inset:8px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Official regional and DPRD emblems beside the invitation heading */
+.official-heading{display:grid;grid-template-columns:64px 1fr 64px;align-items:center;gap:16px;max-width:460px;margin:0 auto 14px}
+.official-heading .eyebrow{white-space:nowrap;text-align:center}
+.official-logo{width:58px;height:58px;object-fit:contain;justify-self:center}
+@media(max-width:480px){.official-heading{grid-template-columns:46px 1fr 46px;gap:8px;max-width:360px}.official-logo{width:42px;height:42px}.official-heading .eyebrow{font-size:8px;letter-spacing:1.6px}}
